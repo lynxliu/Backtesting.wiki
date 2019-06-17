@@ -1,1 +1,2 @@
 When I work for Pine River capital, I lost in so many trade strategies and ideas. Till BJ office manager told me real trader use similar strategy but they had their own parameters. So I want to create a backtesting system to compare strategy’s' parameter and choose the best. This program is designed to backtesting trade strategy parallel and to find the efficiency strategy with best parameter.
+this design for Chinese A stock market 
